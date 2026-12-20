@@ -35,3 +35,17 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Environment Variables ###
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+### AWS Security ###
+*.pem
+*.ppk
+
+### Secret Configuration ###
+application-secret.properties
+application-secret.yml
